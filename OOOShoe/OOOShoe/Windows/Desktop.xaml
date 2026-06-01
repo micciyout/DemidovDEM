@@ -1,0 +1,25 @@
+﻿<Window x:Class="OOOShoe.Windows.Desktop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OOOShoe.Windows"
+        mc:Ignorable="d"
+        Title="ООО Обувь" Height="900" Width="1140"
+        MinHeight="800" MinWidth="1000"
+        MaxHeight="1000" MaxWidth="1200"
+        Icon="/Resources/Icon.JPG">
+    <Grid HorizontalAlignment="Right" VerticalAlignment="Top">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="44*"/>
+            <RowDefinition Height="177*"/>
+        </Grid.RowDefinitions>
+        <Image Grid.Row="0" Margin="10,26,1006,26" Source="/Resources/Icon.png" Stretch="Fill"/>
+        <Button Grid.Row="0" x:Name="btBack" Content="Назад" Click="btBackClick" Style="{StaticResource MainBtn}" Margin="704,138,0,8" Background="#7FFF00" Height="NaN" HorizontalAlignment="Left" Width="200"/>
+        <Button Grid.Row="0" x:Name="ToDesktop" Content="На главную" Click="ToDesktopClick" Style="{StaticResource MainBtn}" Margin="922,138,0,0" HorizontalAlignment="Left" Width="200" Height="30" VerticalAlignment="Top"/>
+        <Label x:Name="LoginInfo" Grid.Row="0" Style="{StaticResource MainLbl}" Margin="704,58,36,88" Width="400"/>
+        <Label  Content="ООО Обувь" FontFamily="Times New Roman" FontSize="30" FontWeight="Bold" Grid.Row="0"  Margin="170,55,734,65"/>
+        <Frame x:Name="DesktopFrame" Grid.Row="1" NavigationUIVisibility="Hidden" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+
+    </Grid>
+</Window>

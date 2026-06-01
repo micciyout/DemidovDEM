@@ -1,0 +1,18 @@
+﻿<Page x:Class="OOOShoe.Pages.ClientPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:OOOShoe.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="820" d:DesignWidth="1120"
+      Title="Страница клиента">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="93*"/>
+            <RowDefinition Height="727*"/>
+        </Grid.RowDefinitions>
+        <Label Content="Страница администратора" Grid.Row="0" Style="{StaticResource MainLbl}" FontSize="22" HorizontalAlignment="Right" Margin="0,16,802,0" VerticalAlignment="Top" Width="285" Height="41"/>
+    </Grid>
+</Page>
